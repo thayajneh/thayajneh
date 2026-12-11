@@ -42,7 +42,7 @@ Academic leader, researcher and educator with more than two decades of experienc
 | M.S., Electrical and Computer Engineering | Jordan University of Science and Technology | 1999 |
 | B.S., Electrical Engineering | Jordan University of Science and Technology | 1997 |
 
-[UC Berkeley certificate project portfolio](../portfolio/uc-berkeley-mlai/README.md)
+[UC Berkeley certificate project portfolio](../portfolio/uc-berkeley-mlai/README.md) · [View certificate](https://certificates.emeritus.org/5cf88c36-12d9-4e22-b901-72b74742057f#acc.UAKg4iyb)
 
 ## Institutional and national leadership
 
