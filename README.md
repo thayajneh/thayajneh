@@ -9,7 +9,7 @@ I work at the intersection of artificial intelligence, cybersecurity, applied cr
 
 [Fordham faculty profile](https://www.fordham.edu/academics/departments/computer-and-information-science/faculty-and-administration/thaier-hayajneh/) · [Google Scholar](https://scholar.google.com/citations?user=ehpkf94AAAAJ) · [Academic CV](cv/README.md) · [GitHub repositories](https://github.com/thayajneh?tab=repositories)
 
-**99 research publications · 6,000+ scholarly citations · IEEE Senior Member**  
+**100+ scholarly publications and 6,000+ citations · IEEE Senior Member**  
 *Research record documented in the November 2026 academic CV.*
 
 ## Research directions
