@@ -11,7 +11,7 @@ Fordham University, New York, NY
 
 Academic leader, researcher and educator with more than two decades of experience in AI, cybersecurity, secure computing and interdisciplinary research. Research interests include AI for cybersecurity, security of LLMs and agentic AI, adversarial machine learning, deepfake detection, applied cryptography, post-quantum security, and IoT security and privacy.
 
-- 99 research publications documented in the November 2026 CV; more than 6,000 scholarly citations.
+- **100+ scholarly publications and 6,000+ citations.** The November 2026 academic CV documents 47 journal articles, 52 conference publications, one doctoral dissertation and one published erratum.
 - Senior Member, IEEE.
 - Fordham University Distinguished Research Award, Sciences and Mathematics (2020).
 
