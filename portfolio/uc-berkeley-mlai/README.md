@@ -2,6 +2,8 @@
 
 **Professional Certificate Portfolio · 2024 · Thaier Hayajneh, Ph.D., SMIEEE**
 
+[View certificate](https://certificates.emeritus.org/5cf88c36-12d9-4e22-b901-72b74742057f#acc.UAKg4iyb)
+
 This portfolio brings together the practical assignments and two-part capstone completed as part of my Professional Certificate in Machine Learning and Artificial Intelligence at the University of California, Berkeley. It demonstrates hands-on experience applying machine learning methods to security and business problems.
 
 ## Capstone project: Phishing URL detection using machine learning
