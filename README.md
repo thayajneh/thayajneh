@@ -7,7 +7,10 @@ Director, Cybersecurity Programs · Fordham University, New York
 
 I work at the intersection of artificial intelligence, cybersecurity, applied cryptography, and secure computing. My academic work combines research, graduate education, interdisciplinary program development, and partnerships with government and industry.
 
-[Fordham faculty profile](https://www.fordham.edu/academics/departments/computer-and-information-science/faculty-and-administration/thaier-hayajneh/) · [Google Scholar](https://scholar.google.com/citations?user=ehpkf94AAAAJ) · [GitHub repositories](https://github.com/thayajneh?tab=repositories)
+[Fordham faculty profile](https://www.fordham.edu/academics/departments/computer-and-information-science/faculty-and-administration/thaier-hayajneh/) · [Google Scholar](https://scholar.google.com/citations?user=ehpkf94AAAAJ) · [Academic CV](cv/README.md) · [GitHub repositories](https://github.com/thayajneh?tab=repositories)
+
+**99 research publications · 6,000+ scholarly citations · IEEE Senior Member**  
+*Research record documented in the November 2026 academic CV.*
 
 ## Research directions
 
@@ -52,24 +55,13 @@ My research portfolio brings together collaborative peer-reviewed work in AI sec
 
 The project pages provide full coauthor attribution and publication references. They are research summaries, not releases of implementation code or datasets. For the complete scholarly record, see [Google Scholar](https://scholar.google.com/citations?user=ehpkf94AAAAJ) and [ORCID](https://orcid.org/0000-0002-8952-1499).
 
-## Applied ML portfolio — UC Berkeley professional certificate projects
+## UC Berkeley — Machine Learning and Artificial Intelligence
 
-### AI for cybersecurity
+**Professional Certificate Portfolio (2024)**
 
-| Project | Focus |
-| --- | --- |
-| [Phishing URL Detection — Model Development](https://github.com/thayajneh/thayajneh-UC-Berkeley-MLAI-CapstoneP2_Hayajneh) | Comparative machine learning evaluation, feature importance and phishing classification |
-| [Phishing URL Detection — Data Exploration](https://github.com/thayajneh/UC-Berkeley-MLAI-CapstoneP1_Hayajneh) | Exploratory data analysis, feature relationships and preprocessing for malicious URL detection |
+[Explore the complete UC Berkeley portfolio](portfolio/uc-berkeley-mlai/README.md)
 
-### Applied machine learning
-
-| Project | Focus |
-| --- | --- |
-| [Comparative Machine Learning Classification](https://github.com/thayajneh/UC-Berkeley-MLAI-Practical3_Hayajneh) | Classification, model tuning and evaluation on bank marketing data |
-| [Used Vehicle Price Prediction](https://github.com/thayajneh/UC-Berkeley-MLAI-Practical2_Hayajneh) | Regression, feature engineering and evaluation on used vehicle data |
-| [Customer Coupon Acceptance Analysis](https://github.com/thayajneh/UC-Berkeley-MLAI-Practical5_Hayajneh) | Exploratory analysis and visualization of contextual factors affecting coupon acceptance |
-
-These repositories contain projects completed through my UC Berkeley professional program in machine learning and artificial intelligence. They are educational experiments and examples of applied methodology, not production systems or claims of independently validated research performance.
+One professional-certificate portfolio comprising three practical applications and a two-part phishing-detection capstone. The portfolio demonstrates applied machine learning, predictive modeling, data analysis, and security-focused classification. The original repositories remain accessible through the portfolio, with their notebooks, reports, and history preserved.
 
 ## Academic leadership and education
 
@@ -87,7 +79,7 @@ Artificial intelligence; AI for cybersecurity; data science for cybersecurity; a
 
 - Ph.D., Information Sciences — University of Pittsburgh.
 - M.S., Telecommunications — University of Pittsburgh.
-- Professional Certificate, Machine Learning and Artificial Intelligence — University of California, Berkeley.
+- Professional Certificate, Machine Learning and Artificial Intelligence — University of California, Berkeley (2024). [Certificate project portfolio](portfolio/uc-berkeley-mlai/README.md).
 
 ## Publications and research impact
 
