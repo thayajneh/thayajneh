@@ -59,7 +59,7 @@ The project pages provide full coauthor attribution and publication references. 
 
 **Professional Certificate Portfolio (2024)**
 
-[Explore the complete UC Berkeley portfolio](portfolio/uc-berkeley-mlai/README.md)
+[Explore the complete UC Berkeley portfolio](portfolio/uc-berkeley-mlai/README.md) · [View certificate](https://certificates.emeritus.org/5cf88c36-12d9-4e22-b901-72b74742057f#acc.UAKg4iyb)
 
 One professional-certificate portfolio comprising three practical applications and a two-part phishing-detection capstone. The portfolio demonstrates applied machine learning, predictive modeling, data analysis, and security-focused classification. The original repositories remain accessible through the portfolio, with their notebooks, reports, and history preserved.
 
@@ -79,7 +79,7 @@ Artificial intelligence; AI for cybersecurity; data science for cybersecurity; a
 
 - Ph.D., Information Sciences — University of Pittsburgh.
 - M.S., Telecommunications — University of Pittsburgh.
-- Professional Certificate, Machine Learning and Artificial Intelligence — University of California, Berkeley (2024). [Certificate project portfolio](portfolio/uc-berkeley-mlai/README.md).
+- Professional Certificate, Machine Learning and Artificial Intelligence — University of California, Berkeley (2024). [Certificate project portfolio](portfolio/uc-berkeley-mlai/README.md) · [View certificate](https://certificates.emeritus.org/5cf88c36-12d9-4e22-b901-72b74742057f#acc.UAKg4iyb).
 
 ## Publications and research impact
 
